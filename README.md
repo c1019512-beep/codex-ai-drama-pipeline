@@ -1,6 +1,6 @@
 # Hamlog AI Drama Pipeline for Codex
 
-Codex용 한국어 AI 드라마 제작 플러그인입니다. 스토리 아이디어를 각본, 컷 프롬프트, 영상 제작 운영, QC와 조립 단계까지 이어갈 수 있도록 4개의 Codex 스킬을 묶었습니다.
+Codex용 한국어 AI 드라마 제작 플러그인입니다. 스토리 아이디어를 각본, 컷 프롬프트, 영상 제작 운영, QC와 조립 단계까지 이어갈 수 있도록 5개의 Codex 스킬을 묶었습니다.
 
 English version: [English](#english)
 
@@ -27,6 +27,7 @@ English version: [English](#english)
    - "이 스토리 아이디어로 한국 드라마 트리트먼트 써줘"
    - "이 씬을 Seedance 2.0 컷 프롬프트로 바꿔줘"
    - "캐릭터 일관성 유지되는 AI 숏드라마 제작 계획 짜줘"
+   - "이 공모전 요강 분석해서 마감이랑 제출 서류 챙겨줘"
 
 영상 조립 같은 일부 단계에서는 ffmpeg 같은 도구가 더 필요할 수 있습니다. 필요할 때 Codex가 안내해 줍니다.
 
@@ -36,6 +37,7 @@ English version: [English](#english)
 - `seedance-cut-prompt`: 각본 씬을 Seedance 2.0용 컷 프롬프트로 변환
 - `ai-character-drama`: 캐릭터 일관성을 유지하는 멀티샷 AI 드라마 제작 워크플로
 - `drama-ops`: 후보 보드, QC 프레임 시트, 리테이크 비교, ffmpeg 조립 스크립트
+- `contest-assistant`: 공모전 비서 — 요강 분석, 심사기준 맞춤 기획서, 자체 평가 점수표, 제출 서류 체크리스트와 마감 D-day 관리(대시보드·캘린더 .ics)
 
 ## 설치
 
@@ -92,6 +94,7 @@ plugins/hamlog-ai-drama-pipeline/
   .claude-plugin/plugin.json
   skills/
     ai-character-drama/
+    contest-assistant/
     drama-ops/
     screenplay-pipeline/
     seedance-cut-prompt/
@@ -105,7 +108,7 @@ CC BY-ND 4.0입니다. 자유롭게 사용하고 원본 그대로 공유할 수 
 
 ## English
 
-Hamlog AI Drama Pipeline for Codex is a Codex plugin for Korean AI drama production. It bundles four Codex skills that move a story idea through screenplay writing, cut prompt generation, production operations, QC, and assembly.
+Hamlog AI Drama Pipeline for Codex is a Codex plugin for Korean AI drama production. It bundles five Codex skills that move a story idea through screenplay writing, cut prompt generation, production operations, QC, and assembly.
 
 ## Included Skills
 
@@ -113,6 +116,7 @@ Hamlog AI Drama Pipeline for Codex is a Codex plugin for Korean AI drama product
 - `seedance-cut-prompt`: screenplay scene to Seedance 2.0 cut prompt conversion
 - `ai-character-drama`: consistent multi-shot character video production workflow
 - `drama-ops`: candidate boards, QC frame sheets, retake comparison, and ffmpeg assembly scripts
+- `contest-assistant`: contest assistant — call-for-entry analysis, criteria-driven proposals, self-evaluation scorecards, submission checklists, and deadline D-day tracking (dashboard and .ics calendar)
 
 ## Install
 
@@ -169,6 +173,7 @@ plugins/hamlog-ai-drama-pipeline/
   .claude-plugin/plugin.json
   skills/
     ai-character-drama/
+    contest-assistant/
     drama-ops/
     screenplay-pipeline/
     seedance-cut-prompt/

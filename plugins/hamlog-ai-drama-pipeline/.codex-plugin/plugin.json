@@ -1,7 +1,7 @@
 {
   "name": "hamlog-ai-drama-pipeline",
   "version": "0.1.0",
-  "description": "Codex skills for Korean AI drama writing, Seedance prompts, consistent character video production, QC, and assembly.",
+  "description": "Codex skills for Korean AI drama writing, Seedance prompts, consistent character video production, QC, and assembly, plus a contest assistant for proposals, self-evaluation, and submission deadlines.",
   "author": {
     "name": "Hamlog AI",
     "url": "https://github.com/hamlog-ai"
@@ -15,7 +15,9 @@
     "screenplay",
     "seedance",
     "video-production",
-    "korean"
+    "korean",
+    "contest",
+    "공모전"
   ],
   "skills": "./skills/",
   "interface": {
@@ -34,7 +36,8 @@
     "defaultPrompt": [
       "Turn this story idea into a Korean drama treatment.",
       "Convert this scene into a Seedance 2.0 cut prompt.",
-      "Plan a consistent-character AI short drama pipeline."
+      "Plan a consistent-character AI short drama pipeline.",
+      "Analyze this contest call and track its submission deadline."
     ]
   }
 }
