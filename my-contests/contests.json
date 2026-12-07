@@ -1,32 +1,6 @@
 {
   "contests": [
     {
-      "id": "arkain",
-      "name": "ARKaiN × VIVID AI 영상 공모전",
-      "deadline": "2026-12-13 23:59",
-      "url": "https://github.com/ysl-bots/Contest-Subscribe-Non-IT/issues/6",
-      "method": "",
-      "status": "planning",
-      "criteria": [],
-      "docs": [],
-      "milestones": [
-        {
-          "name": "제작/작성 완료",
-          "at": "2026-12-10 23:59",
-          "auto": true
-        },
-        {
-          "name": "최종 점검",
-          "at": "2026-12-12 23:59",
-          "auto": true
-        }
-      ],
-      "scores": [],
-      "receipt": "",
-      "memo": "제공 IP 6종+미션 기반, 120초 이하 AI 영상. 모음 페이지 정보 — 공식 요강·제출서류 확인 필요 [마감 시각 미기재 → 23:59 가정, 확인 필요]",
-      "created": "2026-12-07 23:14"
-    },
-    {
       "id": "newtake",
       "name": "뉴테이크 AI 영상 공모전 (숏드라마 부문)",
       "deadline": "2027-01-05 23:59",
@@ -92,6 +66,55 @@
       "receipt": "",
       "memo": "오리지널 스토리, 생성형 AI 2분 이내 예고편, 1인/팀당 1편. 심사기준·제출서류 확인 필요",
       "created": "2026-12-07 23:14"
+    },
+    {
+      "id": "arkain",
+      "name": "VIVID RE:PLAY AI 영상 공모전 (아캐인)",
+      "deadline": "2026-12-13 23:59",
+      "url": "https://www.nc.press/news/articleView.html?idxno=629884",
+      "method": "VIVID 회원가입 → 공모전 페이지에서 IP 선택·미션 확인 → 제출",
+      "status": "planning",
+      "criteria": [],
+      "docs": [
+        {
+          "name": "VIVID 회원가입",
+          "done": false
+        },
+        {
+          "name": "IP 선택·미션 확인",
+          "done": false
+        },
+        {
+          "name": "영상 완성(30~120초 16:9 720p+)",
+          "done": false
+        },
+        {
+          "name": "제출",
+          "done": false
+        }
+      ],
+      "milestones": [
+        {
+          "name": "IP·컨셉 확정",
+          "at": "2026-12-08 12:00"
+        },
+        {
+          "name": "크레딧 50% 환급 제출 기한",
+          "at": "2026-12-10 23:59"
+        },
+        {
+          "name": "수상작 발표",
+          "at": "2026-12-23 23:59"
+        },
+        {
+          "name": "시상식",
+          "at": "2026-12-29 23:59"
+        }
+      ],
+      "scores": [],
+      "receipt": "",
+      "memo": "IP 6종(패트와 매트, 리트와 메트, 럭키짱, 위리이야기, 더 나이트, 이카루스: 휘선전기) 중 택1. 30~120초, 16:9, 720p 이상. 총상금 2,000만원. 심사기준은 공식 페이지 확인 필요",
+      "created": "2026-12-07 23:15"
     }
   ]
 }
