@@ -55,7 +55,7 @@ def dday(d):
     if days == 0:
         left = d - now()
         if left.total_seconds() < 0:
-            return "마감됨"
+            return "지남"
         return f"D-DAY ({int(left.total_seconds() // 3600)}시간 남음)"
     return f"D+{-days}"
 
@@ -128,7 +128,8 @@ def cmd_list(db, a):
     print(f"{'D-day':<20} {'ID':<12} {'상태':<6} {'서류':<6} 이름")
     for c in cs:
         d, n = docs_progress(c)
-        print(f"{dday(deadline(c)):<20} {c['id']:<12} {STATUS_KO[c['status']]:<6} {f'{d}/{n}':<6} {c['name']}  (마감 {c['deadline']})")
+        docs = f"{d}/{n}" if n else "-"
+        print(f"{dday(deadline(c)):<20} {c['id']:<12} {STATUS_KO[c['status']]:<6} {docs:<6} {c['name']}  (마감 {c['deadline']})")
 
 
 def show(c):
@@ -229,10 +230,11 @@ def cmd_due(db, a):
         if now() <= dl <= limit:
             d, n = docs_progress(c)
             warn = "  ⚠ 서류 미완료" if d < n and (dl - now()).days < 3 else ""
-            rows.append((dl, f"[마감] {dday(dl):<18} {c['name']}  서류 {d}/{n}{warn}"))
+            docs = f"서류 {d}/{n}" if n else "서류 미등록"
+            rows.append((dl, f"[마감] {dday(dl):<18} {c['name']}  {docs}{warn}"))
         for m in c["milestones"]:
             t = parse_dt(m["at"])
-            if now().date() <= t.date() and t <= limit:
+            if now() <= t <= limit:
                 rows.append((t, f"[일정] {dday(t):<18} {c['name']} — {m['name']}"))
     if not rows:
         print(f"{a.days}일 내 마감/일정 없음")
